@@ -1,0 +1,22 @@
+# Altium Designer Cache and Temporary Files
+History/
+__Previews/
+Project Logs*/
+Project Outputs*/
+
+# Preview files
+*.SchDocPreview
+*.PcbDocPreview
+
+# Backup files
+*.~*
+
+# Database lock files
+*.ldb
+
+# Auto-conversion notices
+*.PcbDoc.htm
+*.SchDoc.htm
+
+# Local project structure
+*.PrjPcbStructure
